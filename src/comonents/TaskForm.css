@@ -1,0 +1,70 @@
+
+/* Conteneur du formulaire */
+.task-form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre */
+.task-form h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 25px;
+}
+
+/* Labels */
+.task-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #374151;
+}
+
+/* Inputs et textarea */
+.task-form input,
+.task-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+/* Focus */
+.task-form input:focus,
+.task-form textarea:focus {
+  border-color: #2563eb;
+}
+
+/* Textarea */
+.task-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Bouton */
+.task-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Hover */
+.task-form button:hover {
+  background-color: #1d4ed8;
+}
