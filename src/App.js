@@ -1,9 +1,9 @@
-
+import TaskForm from "./comonents/TaskForm";
 
 function App() {
   return (
-    <div className="App">
-
+    <div>
+      <TaskForm />
     </div>
   );
 }
